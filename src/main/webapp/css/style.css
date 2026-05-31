@@ -1,0 +1,76 @@
+@charset "ISO-8859-1";/* ==============================
+   EMPLOYEE PAGE ONLY STYLES
+   ============================== */
+
+.employee-page {
+    background: #ffffff;
+    padding: 25px;
+    width: 850px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.employee-page h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Add Employee link */
+.employee-page .add-employee {
+    display: inline-block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Table */
+.employee-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table header */
+.employee-page th {
+    background-color: #6d28d9;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table cells */
+.employee-page td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+/* Update button */
+.employee-page .emp-update {
+    background-color: #22c55e;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Delete button */
+.employee-page .emp-delete {
+    background-color: #ef4444;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Hover effects */
+.employee-page .emp-update:hover {
+    background-color: #16a34a;
+}
+
+.employee-page .emp-delete:hover {
+    background-color: #dc2626;
+}

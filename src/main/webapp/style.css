@@ -1,0 +1,130 @@
+@charset "ISO-8859-1";
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Page Background ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Card Container ===== */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    width: 420px;
+    border-radius: 10px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== Headings ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ===== Form ===== */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Labels ===== */
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ===== Inputs ===== */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6a11cb;
+}
+
+/* ===== Buttons ===== */
+input[type="submit"],
+button {
+    padding: 10px;
+    background: #6a11cb;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #2575fc;
+}
+
+/* ===== Links ===== */
+a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Table ===== */
+.table-container {
+    width: 800px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #6a11cb;
+    color: white;
+}
+
+.action {
+    padding: 6px 10px;
+    border-radius: 4px;
+    color: white;
+}
+
+.update {
+    background: #28a745;
+}
+
+.delete {
+    background: #dc3545;
+}
+
+/* ===== Extra ===== */
+.center {
+    text-align: center;
+    margin-top: 15px;
+}
